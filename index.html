@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luta 3D - Protótipo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game">
+    <canvas id="canvas"></canvas>
+    <div id="hud">
+      <div id="info">Use A/D para mover o personagem da esquerda. Use ←/→ para mover o personagem da direita. Pressione Espaço para ataque.</div>
+      <div id="shop">
+        <h3>Loja — Roupas / Armas</h3>
+        <div class="item">
+          <img src="assets/placeholder-skin.png" alt="Skin A">
+          <div class="meta">
+            <strong>Skin Neon</strong>
+            <button onclick="buy('Skin Neon')">Comprar via WhatsApp</button>
+          </div>
+        </div>
+        <div class="item">
+          <img src="assets/placeholder-weapon.png" alt="Arma A">
+          <div class="meta">
+            <strong>Espada Kit</strong>
+            <button onclick="buy('Espada Kit')">Comprar via WhatsApp</button>
+          </div>
+        </div>
+        <div class="item">
+          <img src="assets/placeholder-kit.png" alt="Kit Personagem">
+          <div class="meta">
+            <strong>Kit Personagem</strong>
+            <button onclick="buy('Kit Personagem')">Comprar via WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.154.0/build/three.min.js"></script>
+  <!-- If you later use GLTFLoader, add it -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.154.0/examples/js/loaders/GLTFLoader.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
